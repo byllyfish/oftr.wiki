@@ -1,0 +1,5 @@
+* [cdash](http://my.cdash.org/index.php?project=libofp)
+* [travis](https://travis-ci.org/byllyfish/libofp)
+* [launchpad](https://launchpad.net/~byllyfish)
+* [bintray](https://bintray.com/byllyfish/generic/libofp)
+* [coverity](https://scan.coverity.com/projects/5587)
