@@ -3,3 +3,4 @@
 * [launchpad](https://launchpad.net/~byllyfish)
 * [bintray](https://bintray.com/byllyfish/generic/libofp)
 * [coverity](https://scan.coverity.com/projects/5587)
+* [codecov](https://codecov.io/github/byllyfish/libofp?branch=codecov)
